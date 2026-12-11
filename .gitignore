@@ -1,25 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
 # Logs
-logs
 *.log
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules/
-dist/
-.env
-.env.*
-!.env.example
+# Test coverage
+coverage/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Misc
+*.tmp
+*.temp
+.vercel
+
+# Datos reales de ventas (repo público): solo en el equipo local
+tests/fixtures/*.xlsx
+backend/prisma/*.db
+backend/prisma/datos_ventas.json
+backend/prisma/seed-data.json
+
+# Herramientas locales
+.claude/
+.vitest/
+**/.vitest/
+
+# Instaladores de la app de escritorio
+release/
